@@ -2,8 +2,8 @@
 + [Live Page](to be added)
 
 ## Table of Contents
-+ [MVP List](aslkdfjl)
-+ [Database Schema](_______)
-= [Sample State](__________)
-+ [Frontend Routes](__________)
-+ [Backend Routes](_________________)
++ [MVP List](MVP List)
++ [Database Schema](Database Schema)
++ [Sample State](Sample State)
++ [Frontend Routes](Frontend Routes)
++ [Backend Routes](Backend Routes)
