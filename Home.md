@@ -1,4 +1,4 @@
-## Welcome to the aqua-log-rails wiki!
+# Welcome to the aqua-log-rails wiki!
 
-### Table of Contents
+## Table of Contents
 + [MVP List](aslkdfjl)
