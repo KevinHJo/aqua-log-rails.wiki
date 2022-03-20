@@ -43,7 +43,7 @@
 | **`id`**          | integer  | not null, primary key          |
 | **`body`**        | text     | not null                       |
 | **`author_id`**   | integer  | not null, indexed, foreign key |
-| **`parent_id`**   | integer  | not null, indexed, foreign key |
+| **`parent_id`**   | integer  | indexed, foreign key           |
 | **`created_at`**  | datetime | not null                       |
 | **`updated_at`**  | datetime | not null                       |
 + `channel_id` references `channels`
