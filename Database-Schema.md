@@ -41,7 +41,7 @@
 | column name       | datatype | details                        |
 |-------------------|----------|--------------------------------|
 | **`id`**          | integer  | not null, primary key          |
-| **`body`**        | string   | not null                       |
+| **`body`**        | text     | not null                       |
 | **`channel_id`**  | integer  | not null, foreign key          |
 | **`author_id`**   | integer  | not null, indexed, foreign key |
 | **`parent_id`**   | integer  | not null, indexed, foreign key |
