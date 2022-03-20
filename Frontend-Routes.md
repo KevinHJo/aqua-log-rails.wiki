@@ -1,2 +1,15 @@
 + `/`
   * `Splash`
++ `/login`
+  * `SessionForm`
++ `signup`
+  * `SessionForm`
++ `/users/:userId`
+  * `UserShow`
+    + `TankIndex`
++ `/tanks/:tankId`
+  * `TankShow`
++ `forums`
+  * `PostIndex`
++ `forums/:postId`
+  * `PostShow`
