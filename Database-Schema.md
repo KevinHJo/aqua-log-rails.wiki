@@ -27,7 +27,7 @@
 | column name    | datatype | details                        |
 |----------------|----------|--------------------------------|
 | **`id`**         | integer  | not null, primary key          |
-| **`user_id`**    | string   | not null, indexed, foreign key |
+| **`user_id`**    | integer  | not null, indexed, foreign key |
 | **`tank_id`**    | integer  | not null, indexed, foreign key |
 | **`log_type`**   | string   | not null                       |
 | **`value`**      | float    | not null                       |
