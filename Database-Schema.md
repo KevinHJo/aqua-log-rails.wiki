@@ -49,4 +49,3 @@
 + `channel_id` references `channels`
 + `author_id` references `users`
 + `parent_id` references `posts`
-+ index on [`:channel_id`, `:author_id`, `parent_id`]
