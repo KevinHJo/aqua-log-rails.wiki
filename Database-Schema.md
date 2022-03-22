@@ -46,6 +46,5 @@
 | **`parent_id`**   | integer  | indexed, foreign key           |
 | **`created_at`**  | datetime | not null                       |
 | **`updated_at`**  | datetime | not null                       |
-+ `channel_id` references `channels`
 + `author_id` references `users`
 + `parent_id` references `posts`
