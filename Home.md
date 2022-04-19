@@ -1,5 +1,5 @@
 # Welcome to the aqua-log-rails wiki!
-+ [Live Page](to-be-added)
++ [Live Page](https://aqua-log-rails.herokuapp.com/#/)
 
 ## Table of Contents
 + [MVP List](MVP-List)
